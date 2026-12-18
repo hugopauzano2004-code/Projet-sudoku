@@ -10,8 +10,7 @@ Ce projet est un jeu de sudoku interactif avec la possiblilité de vérifier sa 
 
 HTML, 
 CSS,
-Javascript,
-Google Gémini pour l'apprentisage et 
+Javascript, 
 Cursor
 
 ## Installation
